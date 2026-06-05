@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Ultimate Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="main-heading">
+Ultimate Calculator
+</div>
+
+<div class="top">
+
+<button onclick="showCalc()">
+Calculator
+</button>
+
+<button onclick="showConv()">
+Converter
+</button>
+
+</div>
+
+<!-- ========================= -->
+<!-- 🧮 CALCULATOR -->
+<!-- ========================= -->
+
+<div id="calc">
+
+<div class="screen">
+
+<input
+type="text"
+id="display"
+readonly>
+
+</div>
+
+<div class="buttons">
+
+<!-- ROW 1 -->
+
+<button class="danger"
+onclick="clr()">
+AC
+</button>
+
+<button class="sci"
+onclick="backspace()">
+⌫
+</button>
+
+<button class="sci"
+onclick="add('(')">
+(
+</button>
+
+<button class="sci"
+onclick="add(')')">
+)
+</button>
+
+<button class="sci"
+onclick="add('**')">
+xʸ
+</button>
+
+<!-- ROW 2 -->
+
+<button class="sci"
+onclick="add('Math.sin(')">
+sin
+</button>
+
+<button class="sci"
+onclick="add('Math.cos(')">
+cos
+</button>
+
+<button class="sci"
+onclick="add('Math.tan(')">
+tan
+</button>
+
+<button class="sci"
+onclick="add('Math.PI')">
+π
+</button>
+
+<button class="op"
+onclick="add('/')">
+÷
+</button>
+
+<!-- ROW 3 -->
+
+<button class="sci"
+onclick="add('Math.asin(')">
+sin⁻¹
+</button>
+
+<button class="sci"
+onclick="add('Math.acos(')">
+cos⁻¹
+</button>
+
+<button class="sci"
+onclick="add('Math.atan(')">
+tan⁻¹
+</button>
+
+<button class="sci"
+onclick="add('Math.sqrt(')">
+√
+</button>
+
+<button class="op"
+onclick="add('*')">
+×
+</button>
+
+<!-- ROW 4 -->
+
+<button onclick="add('7')">
+7
+</button>
+
+<button onclick="add('8')">
+8
+</button>
+
+<button onclick="add('9')">
+9
+</button>
+
+<button class="op"
+onclick="add('-')">
+−
+</button>
+
+<button class="op"
+onclick="add('+')">
++
+</button>
+
+<!-- ROW 5 -->
+
+<button onclick="add('4')">
+4
+</button>
+
+<button onclick="add('5')">
+5
+</button>
+
+<button onclick="add('6')">
+6
+</button>
+
+<button onclick="add('.')">
+.
+</button>
+
+<button class="eq"
+onclick="calc()">
+=
+</button>
+
+<!-- ROW 6 -->
+
+<button onclick="add('1')">
+1
+</button>
+
+<button onclick="add('2')">
+2
+</button>
+
+<button onclick="add('3')">
+3
+</button>
+
+<button onclick="add('0')">
+0
+</button>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- 🔄 CONVERTER -->
+<!-- ========================= -->
+
+<div id="conv" class="hidden">
+
+<div class="title">
+Universal Converter
+</div>
+
+<div class="grid">
+
+<button onclick="setType('length')">
+<span>📏</span>
+Length
+</button>
+
+<button onclick="setType('mass')">
+<span>⚖️</span>
+Mass
+</button>
+
+<button onclick="setType('temp')">
+<span>🌡️</span>
+Temperature
+</button>
+
+<button onclick="setType('speed')">
+<span>🚀</span>
+Speed
+</button>
+
+<button onclick="setType('time')">
+<span>⏰</span>
+Time
+</button>
+
+<button onclick="setType('data')">
+<span>💾</span>
+Data
+</button>
+
+</div>
+
+<div class="box">
+
+<input
+type="number"
+id="val"
+placeholder="Enter Value">
+
+<div class="row">
+
+<select id="from"></select>
+
+<select id="to"></select>
+
+</div>
+
+<button class="go"
+onclick="convert()">
+Convert
+</button>
+
+<div id="out"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
